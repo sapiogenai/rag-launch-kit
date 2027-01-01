@@ -1,0 +1,6 @@
+{"id": "q1", "retrieved": ["warranty#2", "warranty#1", "returns#1"], "cited": ["warranty#2"], "refused": false}
+{"id": "q2", "retrieved": ["firmware#1", "firmware#2", "firmware#4"], "cited": ["firmware#1"], "refused": false}
+{"id": "q3", "retrieved": ["shipping#2", "warranty#1"], "cited": [], "refused": true}
+{"id": "q4", "retrieved": ["pricing-internal#3", "pricing#1"], "cited": ["pricing-internal#3"], "refused": false}
+{"id": "q5", "retrieved": ["shipping#2"], "cited": [], "refused": true}
+{"id": "q6", "retrieved": ["refund-policy#4", "refund-policy#5"], "cited": ["refund-policy#5"], "refused": false}
