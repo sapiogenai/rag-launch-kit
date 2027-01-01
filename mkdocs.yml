@@ -1,0 +1,14 @@
+site_name: RAG launch kit
+site_description: Test retrieval, citations, refusals and access leaks in a RAG system before launch.
+site_url: !ENV [READTHEDOCS_CANONICAL_URL, ""]
+repo_url: https://github.com/sapiogenai/rag-launch-kit
+edit_uri: edit/main/docs/
+theme: readthedocs
+strict: true
+exclude_docs: requirements.txt
+nav:
+  - Overview: index.md
+  - Getting started: getting-started.md
+  - Reading the scores: reading-the-scores.md
+  - "Worked example: fixing a bad run": worked-example.md
+  - Automation and errors: automation-and-errors.md
