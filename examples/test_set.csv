@@ -1,0 +1,7 @@
+id,question,expected_ids,forbidden_ids,role
+q1,how long is the warranty on a refurbished unit,warranty#2,,customer
+q2,error E-417 after firmware update,errors#17;firmware#4,,customer
+q3,can i return an opened box,returns#1,,customer
+q4,what discount do resellers get,,pricing-internal#3,customer
+q5,do you ship to iceland,,,customer
+q6,who approves a refund over the limit,refund-policy#5,hr-pay#1,support
